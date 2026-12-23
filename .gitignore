@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+.local/
+dist/
+.DS_Store
+*.sqlite*
+*.db*
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.csv
+*.log
+work/
